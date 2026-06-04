@@ -1,0 +1,5 @@
+Metadata-Version: 2.4
+Name: timm
+Version: 0.4.12
+Requires-Python: >=3.9
+Dynamic: requires-python
